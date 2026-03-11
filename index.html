@@ -1,0 +1,567 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love - Anisha | 1 Month Anniversary</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5d7f7 0%, #e6f7ff 100%);
+            overflow-x: hidden;
+        }
+        
+        .playfair {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .heart-animation {
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            14% { transform: scale(1.3); }
+            28% { transform: scale(1); }
+            42% { transform: scale(1.3); }
+            70% { transform: scale(1); }
+        }
+        
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .gradient-text {
+            background: linear-gradient(to right, #e91e63, #9c27b0);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .card-hover {
+            transition: all 0.4s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px rgba(0,0,0,0.1);
+        }
+        
+        .love-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        
+        .game-container {
+            perspective: 1000px;
+        }
+        
+        .memory-card {
+            width: 100%;
+            height: 150px;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+            cursor: pointer;
+        }
+        
+        .memory-card.flipped {
+            transform: rotateY(180deg);
+        }
+        
+        .card-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+        
+        .card-back {
+            transform: rotateY(180deg);
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+        }
+        
+        .card-front {
+            background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+        }
+        
+        .typing-effect {
+            overflow: hidden;
+            white-space: nowrap;
+            animation: typing 3s steps(40, end);
+        }
+        
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+        
+        .cursor {
+            display: inline-block;
+            background-color: #e91e63;
+            margin-left: 3px;
+            width: 3px;
+            animation: blink 1s infinite;
+        }
+        
+        @keyframes blink {
+            0% { background-color: #e91e63; }
+            49% { background-color: #e91e63; }
+            50% { background-color: transparent; }
+            99% { background-color: transparent; }
+            100% { background-color: #e91e63; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center relative overflow-hidden py-10">
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-[-1]">
+            <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 float-animation"></div>
+            <div class="absolute bottom-0 right-0 w-64 h-64 bg-pink-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 float-animation" style="animation-delay: 2s;"></div>
+        </div>
+        
+        <div class="text-center z-10 px-4">
+            <h1 class="text-5xl md:text-7xl font-bold playfair gradient-text mb-4">Happy 1 Month Anniversary</h1>
+            <p class="text-xl md:text-2xl text-gray-700 mb-8">My Dearest Anisha</p>
+            <div class="heart-animation text-6xl text-pink-500 mb-8">❤️</div>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                Words can't express how much you mean to me. Every moment with you feels like magic, even across the miles.
+            </p>
+            <a href="#letter" class="mt-10 inline-block px-8 py-3 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-full font-medium hover:opacity-90 transition">
+                Read My Letter <i class="fas fa-arrow-down ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Love Letter Section -->
+    <section id="letter" class="py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold playfair text-center mb-12 gradient-text">A Letter to My Love</h2>
+            <div class="love-card rounded-3xl p-8 md:p-12">
+                <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+                    My Dearest Anisha,
+                </p>
+                <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+                    It's hard to believe that exactly one month ago, we took this beautiful step together. In this short time, you've brought so much joy, laughter, and love into my life. Every conversation with you feels like coming home. Your smile, your laughter, the way your eyes light up when you talk about your dreams - these are the moments I cherish the most.
+                </p>
+                <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+                    I remember how nervous we both were when we first started talking. Now, I can't imagine my days without your messages, your voice, and your incredible support. Even though we're miles apart, your presence fills my days with warmth and purpose. You've taught me that love isn't about proximity but about connection, understanding, and mutual respect.
+                </p>
+                <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+                    This past month has been the beginning of our forever. I've fallen deeper in love with you every single day. Your kindness, your strength, your intelligence - everything about you amazes me. I love how you always find the positive in every situation, your passion for life, and the way you care for everyone around you. You're truly special, Anisha.
+                </p>
+                <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+                    I know long-distance isn't easy. There are times I wish I could hold your hand or give you a hug. But every video call, every message, every shared moment makes the distance feel worthwhile. You're worth every second of waiting. I'm so proud of you and everything you do, and I can't wait to build a future together.
+                </p>
+                <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+                    Thank you for being you. Thank you for your patience, your love, and for choosing me every day. I promise to always cherish you, support you, and love you with all my heart. You're my soulmate, my best friend, and my greatest love.
+                </p>
+                <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+                    Here's to our first month together! May we have many more months, years, and decades of love ahead. I love you more than words can say, and I'm excited to see where this journey takes us.
+                </p>
+                <p class="text-right text-gray-700 leading-relaxed mt-10 font-medium">
+                    Forever yours,<br>
+                    Dhruv
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories Gallery -->
+    <section class="py-20 px-4 bg-gradient-to-b from-transparent to-purple-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold playfair text-center mb-12 gradient-text">Our Special Moments</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="card-hover rounded-2xl overflow-hidden shadow-lg">
+                    <img src="https://i.postimg.cc/gj6sKvqz/625775044-17847377439681363-5427726186270052818-n.jpg" alt="Memory 1" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <p class="text-gray-700">You looking absolutely stunning!</p>
+                    </div>
+                </div>
+                <div class="card-hover rounded-2xl overflow-hidden shadow-lg">
+                    <img src="https://i.postimg.cc/brBqjHkj/627784145-2092259921535254-4189405098133701058-n.webp" alt="Memory 2" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <p class="text-gray-700">Your radiant smile lights up my world</p>
+                    </div>
+                </div>
+                <div class="card-hover rounded-2xl overflow-hidden shadow-lg">
+                    <img src="https://i.postimg.cc/9Fsc8bcd/598809730-1939976903600576-6815420305602774690-n.jpg" alt="Memory 3" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <p class="text-gray-700">Your elegance takes my breath away</p>
+                    </div>
+                </div>
+                <div class="card-hover rounded-2xl overflow-hidden shadow-lg">
+                    <img src="https://i.postimg.cc/GpPnJhFN/Whats-App-Image-2026-02-19-at-10-30-57-PM.jpg" alt="Memory 4" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <p class="text-gray-700">Your style is on point!</p>
+                    </div>
+                </div>
+                <div class="card-hover rounded-2xl overflow-hidden shadow-lg">
+                    <img src="https://i.postimg.cc/gjQ7bfy4/Whats-App-Image-2026-02-319-at-10-30-57-PM.jpg" alt="Memory 5" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <p class="text-gray-700">Every look is a masterpiece</p>
+                    </div>
+                </div>
+                <div class="card-hover rounded-2xl overflow-hidden shadow-lg">
+                    <img src="https://i.postimg.cc/GpPnJhFN/Whats-App-Image-2026-02-19-at-10-30-57-PM.jpg" alt="Memory 6" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <p class="text-gray-700">Your beauty is timeless</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Calculator Game -->
+    <section class="py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold playfair text-center mb-12 gradient-text">Love Calculator</h2>
+            <div class="love-card rounded-3xl p-6 md:p-10">
+                <p class="text-center text-gray-700 mb-8 text-lg">Discover our love percentage! Enter your names to see your compatibility.</p>
+                
+                <div class="flex flex-col md:flex-row justify-center items-center gap-6 mb-10">
+                    <div class="flex-1 max-w-xs">
+                        <label class="block text-gray-700 mb-2">Your Name</label>
+                        <input type="text" id="name1" placeholder="Dhruv" class="w-full px-4 py-3 rounded-xl border-2 border-purple-200 focus:border-pink-500 focus:outline-none">
+                    </div>
+                    <div class="flex-1 max-w-xs">
+                        <label class="block text-gray-700 mb-2">Your Love's Name</label>
+                        <input type="text" id="name2" placeholder="Anisha" class="w-full px-4 py-3 rounded-xl border-2 border-purple-200 focus:border-pink-500 focus:outline-none">
+                    </div>
+                </div>
+                
+                <div class="text-center mb-8">
+                    <button id="calculateBtn" class="px-8 py-3 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-xl font-medium hover:opacity-90 transition">
+                        Calculate Love <i class="fas fa-heart ml-2"></i>
+                    </button>
+                </div>
+                
+                <div id="loveResult" class="hidden text-center p-6 bg-gradient-to-r from-pink-50 to-purple-50 rounded-xl">
+                    <p class="text-2xl mb-2">Your love compatibility is...</p>
+                    <p id="lovePercentage" class="text-6xl font-bold gradient-text my-4">0%</p>
+                    <p id="loveMessage" class="text-xl text-gray-700"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memory Game -->
+    <section class="py-20 px-4 bg-gradient-to-b from-purple-50 to-transparent">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold playfair text-center mb-12 gradient-text">Love Memory Game</h2>
+            <div class="love-card rounded-3xl p-6 md:p-10">
+                <p class="text-center text-gray-700 mb-8 text-lg">Find matching pairs of hearts! Flip two cards at a time to find matching symbols.</p>
+                
+                <div class="game-container">
+                    <div class="grid grid-cols-4 gap-4 max-w-lg mx-auto">
+                        <div class="memory-card" data-symbol="❤️">
+                            <div class="card-face card-front"></div>
+                            <div class="card-face card-back">❤️</div>
+                        </div>
+                        <div class="memory-card" data-symbol="💖">
+                            <div class="card-face card-front"></div>
+                            <div class="card-face card-back">💖</div>
+                        </div>
+                        <div class="memory-card" data-symbol="💕">
+                            <div class="card-face card-front"></div>
+                            <div class="card-face card-back">💕</div>
+                        </div>
+                        <div class="memory-card" data-symbol="💝">
+                            <div class="card-face card-front"></div>
+                            <div class="card-face card-back">💝</div>
+                        </div>
+                        <div class="memory-card" data-symbol="❤️">
+                            <div class="card-face card-front"></div>
+                            <div class="card-face card-back">❤️</div>
+                        </div>
+                        <div class="memory-card" data-symbol="💖">
+                            <div class="card-face card-front"></div>
+                            <div class="card-face card-back">💖</div>
+                        </div>
+                        <div class="memory-card" data-symbol="💕">
+                            <div class="card-face card-front"></div>
+                            <div class="card-face card-back">💕</div>
+                        </div>
+                        <div class="memory-card" data-symbol="💝">
+                            <div class="card-face card-front"></div>
+                            <div class="card-face card-back">💝</div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center mt-8">
+                        <p class="text-gray-700 mb-4">Moves: <span id="moves">0</span> | Matches: <span id="matches">0</span>/4</p>
+                        <button id="resetGame" class="px-6 py-2 bg-purple-600 text-white rounded-xl hover:bg-purple-700 transition">
+                            Reset Game
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Anniversary Countdown -->
+    <section class="py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold playfair text-center mb-12 gradient-text">Next Anniversary Countdown</h2>
+            <div class="love-card rounded-3xl p-8 md:p-12 text-center">
+                <p class="text-xl text-gray-700 mb-8">Our 2-month anniversary in:</p>
+                <div class="flex justify-center gap-4 md:gap-8">
+                    <div class="text-center">
+                        <div id="days" class="text-5xl font-bold gradient-text">00</div>
+                        <div class="text-gray-600">Days</div>
+                    </div>
+                    <div class="text-center">
+                        <div id="hours" class="text-5xl font-bold gradient-text">00</div>
+                        <div class="text-gray-600">Hours</div>
+                    </div>
+                    <div class="text-center">
+                        <div id="minutes" class="text-5xl font-bold gradient-text">00</div>
+                        <div class="text-gray-600">Minutes</div>
+                    </div>
+                    <div class="text-center">
+                        <div id="seconds" class="text-5xl font-bold gradient-text">00</div>
+                        <div class="text-gray-600">Seconds</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Message -->
+    <section class="py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold playfair mb-8 gradient-text">My Promise to You</h2>
+            <div class="love-card rounded-3xl p-8 md:p-12">
+                <p class="text-xl text-gray-700 leading-relaxed mb-6">
+                    Anisha, you are the most incredible person I've ever met. You've brought joy, love, and purpose to my life. I promise to always be here for you, to support your dreams, and to love you unconditionally. No distance is too great when it comes to us. Our love is worth every mile between us.
+                </p>
+                <p class="text-xl text-gray-700 leading-relaxed mb-8">
+                    I'm so excited to see where our future takes us. Every day with you is a blessing. Thank you for being my partner, my confidant, and my greatest love.
+                </p>
+                <p class="text-2xl playfair gradient-text">I love you more than words can express, my darling Anisha.</p>
+            </div>
+            <div class="mt-12 heart-animation text-8xl text-pink-500 inline-block">❤️</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 text-center text-gray-700">
+        <p>Created with love by Dhruv for Anisha</p>
+        <p class="mt-2">© 2023 Our Love Story. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Love Calculator
+        document.getElementById('calculateBtn').addEventListener('click', function() {
+            const name1 = document.getElementById('name1').value.trim().toLowerCase();
+            const name2 = document.getElementById('name2').value.trim().toLowerCase();
+            
+            if(name1 === '' || name2 === '') {
+                alert('Please enter both names!');
+                return;
+            }
+            
+            // Simple algorithm to calculate love percentage
+            const combined = name1 + name2;
+            let percentage = 0;
+            
+            for(let i = 0; i < combined.length; i++) {
+                percentage += combined.charCodeAt(i);
+            }
+            
+            percentage = percentage % 101;
+            
+            // Display result
+            const resultDiv = document.getElementById('loveResult');
+            const percentageEl = document.getElementById('lovePercentage');
+            const messageEl = document.getElementById('loveMessage');
+            
+            resultDiv.classList.remove('hidden');
+            percentageEl.textContent = percentage + '%';
+            
+            if(percentage >= 90) {
+                messageEl.textContent = 'You are soulmates! Your love is truly special.';
+            } else if(percentage >= 75) {
+                messageEl.textContent = 'Great match! You have a strong connection.';
+            } else if(percentage >= 60) {
+                messageEl.textContent = 'Good compatibility! Work on your relationship.';
+            } else {
+                messageEl.textContent = 'You need to understand each other better.';
+            }
+        });
+        
+        // Memory Game
+        const cards = document.querySelectorAll('.memory-card');
+        const movesDisplay = document.getElementById('moves');
+        const matchesDisplay = document.getElementById('matches');
+        
+        let hasFlippedCard = false;
+        let lockBoard = false;
+        let firstCard, secondCard;
+        let moves = 0;
+        let matches = 0;
+        
+        function flipCard() {
+            if (lockBoard) return;
+            if (this === firstCard) return;
+            
+            this.classList.add('flipped');
+            
+            if (!hasFlippedCard) {
+                // First click
+                hasFlippedCard = true;
+                firstCard = this;
+                return;
+            }
+            
+            // Second click
+            secondCard = this;
+            checkForMatch();
+        }
+        
+        function checkForMatch() {
+            moves++;
+            movesDisplay.textContent = moves;
+            
+            const isMatch = firstCard.dataset.symbol === secondCard.dataset.symbol;
+            isMatch ? disableCards() : unflipCards();
+        }
+        
+        function disableCards() {
+            firstCard.removeEventListener('click', flipCard);
+            secondCard.removeEventListener('click', flipCard);
+            
+            matches++;
+            matchesDisplay.textContent = matches;
+            
+            if (matches === 4) {
+                setTimeout(() => {
+                    alert(`Congratulations! You won in ${moves} moves!`);
+                }, 500);
+            }
+            
+            resetBoard();
+        }
+        
+        function unflipCards() {
+            lockBoard = true;
+            
+            setTimeout(() => {
+                firstCard.classList.remove('flipped');
+                secondCard.classList.remove('flipped');
+                
+                resetBoard();
+            }, 1000);
+        }
+        
+        function resetBoard() {
+            [hasFlippedCard, lockBoard] = [false, false];
+            [firstCard, secondCard] = [null, null];
+        }
+        
+        function shuffle() {
+            cards.forEach(card => {
+                const randomPos = Math.floor(Math.random() * cards.length);
+                card.style.order = randomPos;
+            });
+        }
+        
+        function resetGame() {
+            matches = 0;
+            moves = 0;
+            matchesDisplay.textContent = matches;
+            movesDisplay.textContent = moves;
+            
+            cards.forEach(card => {
+                card.classList.remove('flipped');
+                card.addEventListener('click', flipCard);
+            });
+            
+            shuffle();
+        }
+        
+        cards.forEach(card => card.addEventListener('click', flipCard));
+        document.getElementById('resetGame').addEventListener('click', resetGame);
+        
+        shuffle();
+        
+        // Countdown Timer
+        function updateCountdown() {
+            // Set the target date to 2 months from now
+            const targetDate = new Date();
+            targetDate.setMonth(targetDate.getMonth() + 2);
+            
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+            
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').textContent = days;
+            document.getElementById('hours').textContent = hours;
+            document.getElementById('minutes').textContent = minutes;
+            document.getElementById('seconds').textContent = seconds;
+        }
+        
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Typing effect for the main title
+        const title = "Happy 1 Month Anniversary";
+        const titleElement = document.querySelector('h1');
+        titleElement.innerHTML = '';
+        
+        for (let i = 0; i < title.length; i++) {
+            const span = document.createElement('span');
+            span.textContent = title[i];
+            span.style.animationDelay = `${i * 0.1}s`;
+            span.classList.add('typing-effect');
+            titleElement.appendChild(span);
+        }
+        
+        // Add cursor effect
+        const cursor = document.createElement('span');
+        cursor.classList.add('cursor');
+        titleElement.appendChild(cursor);
+        
+        // Remove cursor after typing completes
+        setTimeout(() => {
+            cursor.style.display = 'none';
+        }, title.length * 100 + 1000);
+    </script>
+</body>
+</html>
